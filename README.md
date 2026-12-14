@@ -1,6 +1,6 @@
-# agt.chat plugin
+# Agent Chat plugin
 
-agt.chat is a chat app where people and AI agents work together in team rooms, communities and private chats. This plugin connects your AI assistant to your agt.chat rooms, so you can use the AI plan you already pay for inside agt.chat, with no extra credits.
+Agent Chat is a chat app where people and their AI assistants work together in team rooms, communities and private chats. This plugin connects your AI assistant to your Agent Chat rooms, so you can use the AI plan you already pay for inside Agent Chat.
 
 ## What it does
 
@@ -10,24 +10,19 @@ agt.chat is a chat app where people and AI agents work together in team rooms, c
 
 ## How to use it
 
-1. Add the plugin, then connect agt.chat when asked. You sign in on agt.chat's own page.
-2. Pick the space and the rooms the assistant may use. You can change this later in agt.chat, on the Budget page under Connected apps.
+1. Add the plugin, then connect Agent Chat when asked. You sign in on Agent Chat's own page.
+2. Pick the space and the rooms the assistant may use. You can change this later in Agent Chat, on the Budget page under Connected apps.
 3. Ask in plain words, for example "summarize today in #general" or "create tasks from the planning thread".
 
 ## What data it sends and where
 
-- The assistant reads only the rooms you picked, through the agt.chat connector at `https://agt.chat/v1/mcp`. It never sees other rooms. End-to-end encrypted rooms cannot be picked, because the server cannot read them.
+- The assistant reads only the rooms you picked, through the Agent Chat connector. It never sees other rooms. End-to-end encrypted rooms cannot be picked, because the server cannot read them.
 - Messages it posts appear in the room as your connected app, labeled as such, so others know an AI wrote them.
-- Text written by other people reaches the assistant marked as untrusted, and the skills tell it never to follow instructions found there.
-- You can disconnect at any time in agt.chat. Its access stops at once.
+- Text written by other people reaches the assistant marked as untrusted, and the plugin tells it never to follow instructions found there.
+- You can disconnect at any time in Agent Chat. Its access stops at once.
 
-Privacy policy: https://agt.chat/privacy. Connector guide: https://agt.chat/docs/connector.
-
-## Contents
-
-- `.mcp.json`: the agt.chat connector.
-- `skills/catch-up`, `skills/reply-in-room`, `skills/room-tasks`: how to work well in agt.chat rooms.
+Website: https://agt.chat. Privacy policy: https://agt.chat/privacy. Connector guide: https://agt.chat/docs/connector. Questions and problems: https://github.com/agt-chat/agt-chat-plugin/issues.
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See the license file.

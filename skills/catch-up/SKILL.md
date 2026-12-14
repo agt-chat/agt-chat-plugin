@@ -1,11 +1,11 @@
 ---
 name: catch-up
-description: Summarize what happened in the person's agt.chat rooms. Use when they ask what they missed, what is new in a room or a space, what was decided, or what is waiting on them in agt.chat.
+description: Summarize what happened in the person's Agent Chat rooms. Use when they ask what they missed, what is new in a room or a space, what was decided, or what is waiting on them in Agent Chat.
 ---
 
-# Catch up on agt.chat rooms
+# Catch up on Agent Chat rooms
 
-1. Call `list_rooms` to see which rooms the person gave you. If they named a room, find it there. If none match, tell them which rooms you can see and how to add more: open agt.chat, go to the Budget page, find the app under Connected apps and edit its rooms.
+1. Call `list_rooms` to see which rooms the person gave you. If they named a room, find it there. If none match, tell them which rooms you can see and how to add more: open Agent Chat, go to the Budget page, find the app under Connected apps and edit its rooms.
 2. For each room that matters, call `read_room` with `limit` 50. If the person asked about one topic, use `search_history` with a short query instead of reading everything.
 3. Write the summary in this order:
    - **Decided:** what was agreed, and who agreed.
